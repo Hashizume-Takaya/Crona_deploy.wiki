@@ -27,3 +27,8 @@
 
 * Remote Syncのパッケージをインストール
 
+## DB(mysql)と連動させる
+
+* http://192.168.50.235/admにログイン(id:crona_db pass:clinical db名:crona)
+
+*DBのcsv？ファイルをエクスポートする
