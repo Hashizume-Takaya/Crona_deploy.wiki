@@ -1,6 +1,9 @@
 # <Crona環境構築まとめ>
 
-## rubyの導入. 
+## sshローカルサーバーにログイン
+ * cd var/www/vhosts/にパスしてcronaのディレクトーを作成（mkdir corn）
+
+## ssh内にてrubyの導入. 
 * rbenvのインストール(バージョン管理をするため)<br>
   >> $sudo brew install ruby-­build
   >> $sudo rbenv install 2.2.3<br>
@@ -11,15 +14,16 @@
 * rubyのバージョンが2.2.3p173であることを確認<br>
   >> $ruby-v
 
-## テストサーバーにてapacheの設定
+## apacheの設定
 * passengerのインストール
  >> $gem install passenger
 
 * Apacheモジュールのビルドとインストール
  >> $passenger-install-apache2-modulev
 
-* returnを押す<br>
->> ![](/Users/takaya1019/Desktop/スクリーンショット 2017-12-25 11.25.26.png)
-
 * passenger-install-apache2-moduleの最終段階の画面で"Please edit your Apache configuration file, and add these lines:"という指示とともにhttpd.confに追加すべき設定内容が表示されますので、httpd.confを修正
+
+## sshにATOMを同期させる
+
+* Remote Syncのパッケージをインストール
 
