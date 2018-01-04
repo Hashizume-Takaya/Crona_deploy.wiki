@@ -5,7 +5,7 @@
 
 ## ssh内にてrubyの導入. 
 * rbenvのインストール(バージョン管理をするため)<br>
-  >> $sudo brew install ruby-­build
+  >> $sudo brew install ruby-­build<br>
   >> $sudo rbenv install 2.2.3<br>
 * railsのインストール<br>
   >> $sudo gem install rails
@@ -31,4 +31,4 @@
 
 * http://192.168.50.235/admにログイン(id:crona_db pass:clinical db名:crona)
 
-*DBのcsv？ファイルをエクスポートする
+*　DBのcsv？ファイルをエクスポートする
